@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Wbsite</title>
+    <link rel="stylesheet" href = "style.css">
+</head>
+<body>
+
+    <h1 style = "font-size: 24px; color: blue;"></h1>Hello World!</h1>
+    <h3>A Subtitle</h3>
+
+    <button id = "navigateButton"> Go to another page</button>
+    <script>
+        const navigateButton = document.getElementById("navigateButton")
+        navigateButton.addEventlistener("click", function(){
+            window.location.href = "test.html"
+        }
+    )
+    </script>
+    
+    <p id = "main">My name is Eunchae Hong</p>
+    <p>Today is a <b>good</b> day</p>
+    <p>I will get an A in <i>DS4200</i>.</p>
+
+    <p class = "link"><a href = "https://www.northeastern.edu">Check my University</p></a>
+    <p class = "link"><a href = "test.html">Check the test page</a></p>
+
+    <ul>
+        <li>Talk to my TAs</li>
+        <li>Regrade your homework</li>
+        <li>Read some paper</li>
+    </ul>
+
+    <img SRC = "https://upload.wikimedia.org/wikipedia/commons/1/15/Cat_August_2010-4.jpg"
+    alt = "my picture" width = 500
+
+    <script src='https://d3js.org/d3.v7.min.js'></script>
+    <script src='test.js'></script>   
+</body>
+</html>
